@@ -1,0 +1,127 @@
+Info: Processing symbol 'C1:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C2:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C3:Footprints:T491A'.
+Info: Processing symbol 'C4:Footprints:T491A'.
+Info: Processing symbol 'C5:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C6:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C7:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C8:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C9:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C10:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C11:Footprints:T491A'.
+Info: Processing symbol 'C12:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C13:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C14:Footprints:T491A'.
+Info: Processing symbol 'C15:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C16:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C17:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C18:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C19:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C20:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C21:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C22:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C23:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C24:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C25:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'D1:Footprints:LEDC2012X120N'.
+Info: Processing symbol 'D2:Footprints:LEDC2012X120N'.
+Info: Processing symbol 'D3:Footprints:LEDC2012X120N'.
+Info: Processing symbol 'D4:Footprints:LEDC2012X120N'.
+Info: Processing symbol 'D5:Footprints:LEDC2012X120N'.
+Info: Processing symbol 'D6:Footprints:LEDC2012X120N'.
+Info: Processing symbol 'F1:Footprints:FUSC3226X100N'.
+Info: Processing symbol 'FB1:Footprints:BEADC2012X105N'.
+Info: Processing symbol 'J1:Footprints:BELFUSE_SS-52400-002'.
+Info: Processing symbol 'R23:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R24:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R25:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R26:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R27:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R28:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R29:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R30:Footprints:TRIM_35WR100KLFTR'.
+Info: Processing symbol 'R31:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R35:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R36:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'SW1:Footprints:SW_USLPT2819DT2TR'.
+Info: Processing symbol 'SW2:Footprints:SW_USLPT2819DT2TR'.
+Info: Processing symbol 'J4:Footprints:JST_B4B-XH-AM__LF__SN_'.
+Info: Processing symbol 'TP1:TestPoint:TestPoint_Pad_D1.0mm'.
+Info: Processing symbol 'TP2:TestPoint:TestPoint_Pad_D1.0mm'.
+Info: Processing symbol 'TP3:TestPoint:TestPoint_Pad_D1.0mm'.
+Info: Processing symbol 'TP4:TestPoint:TestPoint_Pad_D1.0mm'.
+Info: Processing symbol 'U1:Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm'.
+Info: Processing symbol 'U2:Footprints:SOIC127P790X216-8N'.
+Info: Processing symbol 'U3:Package_TO_SOT_SMD:SOT-23-6'.
+Info: Processing symbol 'U4:Footprints:QFN50P400X400X100-21N'.
+Info: Processing symbol 'U5:Footprints:MODULE_ESP32-C3-WROOM-02-H4'.
+Info: Processing symbol 'U6:Footprints:PSON65P250X250X100-8N'.
+Info: Processing symbol 'J2:Footprints:JST_B2B-PH-SM4-TB'.
+Info: Processing symbol 'U7:Footprints:SOT65P210X110-5N'.
+Info: Processing symbol 'VR1:Footprints:VREG_LM1117MPX-3.3_NOPB'.
+Info: Processing symbol 'J3:Footprints:AMPHENOL_GSD090012SEU'.
+Info: Processing symbol 'R9:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'J5:Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical'.
+Info: Processing symbol 'MK1:Footprints:CUI_CMC-5042PF-AC'.
+Info: Processing symbol 'Q1:Footprints:TRANS_TEMT6000X01'.
+Info: Processing symbol 'Q2:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'Q3:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'R1:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R2:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R3:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R4:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R5:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R6:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R7:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R8:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R10:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R11:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R12:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R13:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R14:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R15:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R16:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R17:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R18:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R19:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R20:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R21:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R22:Resistor_SMD:R_0805_2012Metric'.
+Warning: No net found for component J1 pad G4 (no pin G4 in symbol).
+Warning: No net found for component J1 pad A10 (no pin A10 in symbol).
+Warning: No net found for component J1 pad A11 (no pin A11 in symbol).
+Warning: No net found for component J1 pad B3 (no pin B3 in symbol).
+Warning: No net found for component J1 pad A9 (no pin A9 in symbol).
+Warning: No net found for component J1 pad G2 (no pin G2 in symbol).
+Warning: No net found for component J1 pad A3 (no pin A3 in symbol).
+Warning: No net found for component J1 pad S2 (no pin S2 in symbol).
+Warning: No net found for component J1 pad G1 (no pin G1 in symbol).
+Warning: No net found for component J1 pad B9 (no pin B9 in symbol).
+Warning: No net found for component J1 pad A2 (no pin A2 in symbol).
+Warning: No net found for component J1 pad B4 (no pin B4 in symbol).
+Warning: No net found for component J1 pad G3 (no pin G3 in symbol).
+Warning: No net found for component J1 pad B10 (no pin B10 in symbol).
+Warning: No net found for component J1 pad S1 (no pin S1 in symbol).
+Warning: No net found for component J1 pad S4 (no pin S4 in symbol).
+Warning: No net found for component J1 pad A1 (no pin A1 in symbol).
+Warning: No net found for component J1 pad A12 (no pin A12 in symbol).
+Warning: No net found for component J1 pad B2 (no pin B2 in symbol).
+Warning: No net found for component J1 pad A4 (no pin A4 in symbol).
+Warning: No net found for component J1 pad B12 (no pin B12 in symbol).
+Warning: No net found for component J1 pad S3 (no pin S3 in symbol).
+Warning: No net found for component J1 pad B1 (no pin B1 in symbol).
+Warning: No net found for component J2 pad S1 (no pin S1 in symbol).
+Warning: No net found for component J2 pad S2 (no pin S2 in symbol).
+Warning: No net found for component Q1 pad 2 (no pin 2 in symbol).
+Warning: No net found for component J1 pad B11 (no pin B11 in symbol).
+Error: J1 pad VBUS not found in Footprints:BELFUSE_SS-52400-002.
+Error: J1 pad GND not found in Footprints:BELFUSE_SS-52400-002.
+Error: J1 pad S not found in Footprints:BELFUSE_SS-52400-002.
+Error: J1 pad NC1 not found in Footprints:BELFUSE_SS-52400-002.
+Error: J1 pad NC2 not found in Footprints:BELFUSE_SS-52400-002.
+Error: J1 pad NC3 not found in Footprints:BELFUSE_SS-52400-002.
+Error: J2 pad NC1 not found in Footprints:JST_B2B-PH-SM4-TB.
+Error: J2 pad NC2 not found in Footprints:JST_B2B-PH-SM4-TB.
+
+
+Info: Total warnings: 27, errors: 8.

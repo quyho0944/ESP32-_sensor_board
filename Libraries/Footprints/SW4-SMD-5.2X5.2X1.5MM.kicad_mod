@@ -1,0 +1,224 @@
+(footprint "SW4-SMD-5.2X5.2X1.5MM"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -0.07762 -3.249634 0)
+		(layer "F.SilkS")
+		(uuid "8ebe7676-4391-414c-ab0d-0d0b2486105a")
+		(effects
+			(font
+				(size 0.701109 0.701109)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW4-SMD-5.2X5.2X1.5MM"
+		(at 4.968398 -0.21754 0)
+		(layer "F.Fab")
+		(uuid "81630600-9380-4965-b04e-c31609b3c67a")
+		(effects
+			(font
+				(size 0.500091 0.500091)
+				(thickness 0.125023)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "382e6f09-5e5c-44d7-940a-c8c803fc4847")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6edd4cce-9209-413d-b855-44cb59722dba")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.5 2.6)
+		(end -2.4 1.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a53d7583-dcb1-49a5-bad2-df91a7e8ee39")
+	)
+	(fp_line
+		(start -1.45982 2.6)
+		(end -1.5 2.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "becbf565-5eaa-460e-bea5-317b55572afb")
+	)
+	(fp_line
+		(start -1.4 -2.6)
+		(end -2.4 -1.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bfdf2a09-e402-4e2a-a864-c9afa49c0ab6")
+	)
+	(fp_line
+		(start -1.4 -2.6)
+		(end 1.5 -2.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9078051c-ea69-4360-980c-c66ddd6e0927")
+	)
+	(fp_line
+		(start -1.1 2.6)
+		(end -1.45982 2.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a2b5cb4a-3dd3-4ebf-9245-6b9080148996")
+	)
+	(fp_line
+		(start 1.5 -2.6)
+		(end 2.4 -1.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ada2c265-1afe-46b0-a203-0119a606168b")
+	)
+	(fp_line
+		(start 1.5 2.6)
+		(end -1.1 2.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "776b60c0-e3c3-4ead-800d-ff5d6f487b58")
+	)
+	(fp_line
+		(start 1.5 2.6)
+		(end 2.4 1.7)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1bdbeaee-df5b-45e1-98f5-b35857efa60e")
+	)
+	(fp_poly
+		(pts
+			(xy -2.50085 -2.6) (xy 2.6 -2.6) (xy 2.6 2.60088) (xy -2.50085 2.60088)
+		)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.CrtYd")
+		(uuid "05710cbd-8807-40e8-86fa-dd7a6cc7f4e6")
+	)
+	(fp_line
+		(start -2.6 -1.39584)
+		(end -1.39584 -2.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "72502fbb-bc6a-41d7-8eb5-33c45ce04769")
+	)
+	(fp_line
+		(start -1.45982 2.6)
+		(end -2.6 1.45982)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "26201f1e-005a-4fd5-a013-671a36edafe1")
+	)
+	(fp_line
+		(start 1.43381 -2.6)
+		(end 2.6 -1.43381)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "92cda88d-4b5f-4d33-bb1f-8f1aa0ae1977")
+	)
+	(fp_line
+		(start 2.6 1.46863)
+		(end 1.46863 2.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ebc1c012-aef5-4e66-bf15-3a0b743a9875")
+	)
+	(pad "1" smd rect
+		(at -3 -1.85)
+		(size 1 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "004657fe-b7db-4a42-89c2-dda52d5b702e")
+	)
+	(pad "2" smd rect
+		(at 3 -1.85)
+		(size 1 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "3175c7c9-0dd2-48ab-a9db-1cff6ca2536f")
+	)
+	(pad "3" smd rect
+		(at -3 1.85)
+		(size 1 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "731f702c-4605-4083-a4f5-80411b63698f")
+	)
+	(pad "4" smd rect
+		(at 3 1.85)
+		(size 1 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "77a08a44-6f0f-4401-83a0-bd11752a1255")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/hophu/Documents/Giai_doan_1/Kicad/Projects/ESP32_sensor_board/Libraries/3D_models/SMD-BUTTON_4P-5.2X5.2X1.5MM-SKQGADE010_.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

@@ -1,0 +1,227 @@
+(footprint "TRANS_TEMT6000X01"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -1.077583 -1.607158 0)
+		(layer "F.SilkS")
+		(uuid "612e4e59-bd93-469b-bd48-7d50c858851b")
+		(effects
+			(font
+				(size 0.480705 0.480705)
+				(thickness 0.120176)
+			)
+		)
+	)
+	(property "Value" "TRANS_TEMT6000X01"
+		(at 2.585794 1.597795 0)
+		(layer "F.Fab")
+		(uuid "07a01f80-ca30-43e2-932a-0004edd9a1a8")
+		(effects
+			(font
+				(size 0.48078 0.48078)
+				(thickness 0.120195)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6febe0f3-ab13-4e83-89c7-6db93cf2af92")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6639d02f-f955-41e6-903e-627c23987f13")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.82 -1.075)
+		(end 2.075 -1.075)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a41e9ea3-c102-4f15-92f6-34c3a96e439c")
+	)
+	(fp_line
+		(start 2.075 -1.075)
+		(end 2.075 -0.87)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bf8ec274-34c5-4b6c-9216-23aecb861f19")
+	)
+	(fp_line
+		(start 2.075 0.88)
+		(end 2.075 1.075)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d2159de3-4896-4712-8f7c-08e4c61adde6")
+	)
+	(fp_line
+		(start 2.075 1.075)
+		(end -0.83 1.075)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c199accb-9c5b-4fd2-bc8d-de5bddcdc8c3")
+	)
+	(fp_circle
+		(center -3 -0.7)
+		(end -2.9 -0.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "95e8cc72-cd71-4ee6-9a13-3c49cc08330c")
+	)
+	(fp_line
+		(start -2.555 -1.325)
+		(end 2.555 -1.325)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "970dc851-90e2-4a8e-bf99-c466d53c1916")
+	)
+	(fp_line
+		(start -2.555 1.325)
+		(end -2.555 -1.325)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "110944c0-7ee8-4fa9-bf88-8d077e689d7a")
+	)
+	(fp_line
+		(start 2.555 -1.325)
+		(end 2.555 1.325)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4689e557-3948-40c1-8408-428448cc6c32")
+	)
+	(fp_line
+		(start 2.555 1.325)
+		(end -2.555 1.325)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "48acb71e-ac45-40a4-9505-0557e0df98ef")
+	)
+	(fp_line
+		(start -2.075 -1.075)
+		(end 2.075 -1.075)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6064934d-72d7-4930-b967-93dfe8a2d4db")
+	)
+	(fp_line
+		(start -2.075 1.075)
+		(end -2.075 -1.075)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fe28cc10-356e-43f9-86ca-4e88bba1eb6a")
+	)
+	(fp_line
+		(start 2.075 -1.075)
+		(end 2.075 1.075)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0a1fb86e-5f4b-47df-b1f2-3fc10bba0c0f")
+	)
+	(fp_line
+		(start 2.075 1.075)
+		(end -2.075 1.075)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2db27a98-4115-4ce1-aace-f3aa5a551994")
+	)
+	(fp_circle
+		(center -3 -0.7)
+		(end -2.9 -0.7)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c4945d14-8599-4caf-aebe-6b03b98d8104")
+	)
+	(pad "1" smd rect
+		(at -1.755 -0.55)
+		(size 1.1 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "8869167b-a116-494a-9c9f-6a8301e03af1")
+	)
+	(pad "2" smd rect
+		(at -1.755 0.55)
+		(size 1.1 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "b258288b-b1d5-4507-ac0a-3a7c4919d0cf")
+	)
+	(pad "3" smd rect
+		(at 1.755 0)
+		(size 1.1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "a4ea83b5-fa69-46af-8595-348e59e86920")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/hophu/Documents/Giai_doan_1/Kicad/Projects/ESP32_sensor_board/Libraries/3D_models/TEMT6000X01.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

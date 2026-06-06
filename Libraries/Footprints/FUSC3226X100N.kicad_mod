@@ -1,0 +1,180 @@
+(footprint "FUSC3226X100N"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "0ZCH0110AF2E")
+	(tags "Fuse")
+	(property "Reference" "F**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "2058df49-a732-4478-b971-04a5c334a799")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "FUSC3226X100N"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "5bd1aef8-c0d5-4b5b-a31e-e64daaee54d8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eef4c715-f0f1-482f-a7e1-10cc2d82b738")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cd0428bf-982e-4200-be38-8567675fbb93")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0 -1.188)
+		(end 0 1.188)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ee131609-929c-4e10-94af-f0e4c98f98e2")
+	)
+	(fp_line
+		(start -2.325 -1.655)
+		(end 2.325 -1.655)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3b11f7c1-15b1-428a-9694-99c7c0161ea3")
+	)
+	(fp_line
+		(start -2.325 1.655)
+		(end -2.325 -1.655)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9c6f08bf-cb74-4726-baa9-9697d2882bfb")
+	)
+	(fp_line
+		(start 2.325 -1.655)
+		(end 2.325 1.655)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "093a5c69-310e-4dd9-a8c8-c229b3d46acc")
+	)
+	(fp_line
+		(start 2.325 1.655)
+		(end -2.325 1.655)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c07265c5-ab9e-4e4f-a42e-a50d69617dd0")
+	)
+	(fp_line
+		(start -1.608 -1.288)
+		(end 1.608 -1.288)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "594d9bbd-e697-4af2-910c-ad3ee58c5e00")
+	)
+	(fp_line
+		(start -1.608 1.288)
+		(end -1.608 -1.288)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2cd14553-62ab-4141-a7ec-e0a7c155137e")
+	)
+	(fp_line
+		(start 1.608 -1.288)
+		(end 1.608 1.288)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "38541562-c1c6-44ae-8fed-4d6e1be5f571")
+	)
+	(fp_line
+		(start 1.608 1.288)
+		(end -1.608 1.288)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0a8c0604-8a58-4183-b0e6-c4a09c1eff6c")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "ed3ee7a0-b3a2-4829-8410-f80280f4688d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.62 0)
+		(size 0.91 2.81)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a5f9c8f0-948a-4c44-8a50-2f36ebaf6ae1")
+	)
+	(pad "2" smd rect
+		(at 1.62 0)
+		(size 0.91 2.81)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9a9dd652-c614-49b4-b430-bf255ef5ed33")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/hophu/Documents/Giai_doan_1/Kicad/Projects/ESP32_sensor_board/Libraries/3D_models/0ZCH0110AF2E.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
